@@ -1,0 +1,10 @@
+node_modules/
+com.junio.clockparts.sdPlugin/bin/
+test-bin/
+*.streamDeckPlugin
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db

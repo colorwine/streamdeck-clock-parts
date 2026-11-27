@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "test-bin",
+    "sourceMap": false
+  },
+  "include": [
+    "src/clock-format.ts",
+    "src/clock-image.ts",
+    "src/clock-style.ts",
+    "src/clock-scheduler.ts"
+  ]
+}

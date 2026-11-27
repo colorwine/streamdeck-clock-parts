@@ -1,0 +1,91 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "UUID": "com.junio.clockparts.hour",
+      "Name": "Hora",
+      "Icon": "imgs/actions/hour",
+      "Tooltip": "Exibe a hora atual",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actions/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.junio.clockparts.minute",
+      "Name": "Minuto",
+      "Icon": "imgs/actions/minute",
+      "Tooltip": "Exibe os minutos atuais",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actions/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.junio.clockparts.second",
+      "Name": "Segundo",
+      "Icon": "imgs/actions/second",
+      "Tooltip": "Exibe os segundos atuais",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actions/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.junio.clockparts.date",
+      "Name": "Data",
+      "Icon": "imgs/actions/date",
+      "Tooltip": "Exibe o dia e o mês em duas linhas",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/actions/key"
+        }
+      ]
+    }
+  ],
+  "Author": "Junio",
+  "Category": "Relógio em Partes",
+  "CategoryIcon": "imgs/plugin/category",
+  "CodePath": "bin/plugin.js",
+  "Description": "Ações leves para exibir partes do relógio em botões do Stream Deck.",
+  "Icon": "imgs/plugin/icon",
+  "Name": "Relógio em Partes",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "UUID": "com.junio.clockparts",
+  "Version": "0.1.8.0"
+}

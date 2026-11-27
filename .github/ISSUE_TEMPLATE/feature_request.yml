@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement or new action.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What problem should this solve?
+      description: Explain the use case and the outcome you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe your idea, if you have one.
